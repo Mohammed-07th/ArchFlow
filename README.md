@@ -102,6 +102,7 @@ archflow/
 │   ├── tests/           # Vitest test suite
 │   └── assets/
 ├── public/
+├── PRD.md               # product requirements document
 ├── AGENTS.md            # rules the AI agent follows
 ├── SECURITY_REVIEW.md   # documented vulnerability + manual review
 └── README.md
