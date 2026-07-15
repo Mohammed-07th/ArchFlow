@@ -10,6 +10,13 @@ Everything runs fully offline in the browser: authentication, projects,
 and diagrams are stored securely in LocalStorage. No backend, no
 external APIs.
 
+## Author
+
+| | |
+| --- | --- |
+| **Name** | Mohammed ALSHAIGI |
+| **Group members** | 1 (solo project) |
+
 ## Features
 
 - **Authentication** — register, login, logout. Passwords are hashed
