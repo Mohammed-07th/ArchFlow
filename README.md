@@ -117,8 +117,17 @@ See [SECURITY_REVIEW.md](SECURITY_REVIEW.md) for the full review. Highlights:
 
 ## Screenshots
 
-> Run `npm run dev` and take screenshots of the Login page, Dashboard,
-> and Builder canvas for the presentation.
+### Login
+
+![Login page](docs/screenshots/login.png)
+
+### Dashboard
+
+![Dashboard with projects and search](docs/screenshots/dashboard.png)
+
+### Architecture Builder
+
+![Builder canvas with a payment-system diagram](docs/screenshots/builder.png)
 
 ## Data Model
 
